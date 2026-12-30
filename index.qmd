@@ -1,0 +1,24 @@
+---
+title: "Lab-report-2026-12-30"
+subtitle: "Public Shared Lab Notes & Multi-Engine Inference Benchmarks"
+---
+
+Welcome to **`Lab-report-2026-12-30`** — five days of verified multi-engine inference benchmarking, Arc Pro B70 GuC firmware qualification, speculative-decoding greedy-parity audits, agentic LoRA transfer and SWE-bench Verified evaluations, and upstream hardware receipts from **`jds1-ai`** (`2026-12-25T13:52:00Z`–`2026-12-30T11:21:00Z` UTC).
+
+## Latest Report
+
+- **[Multi-Engine Lab Coverage Update: Intel Arc (`GuC 70.83.0`, `xe-serve` Wave 3 & `#538+#539`, `b-line` `#145`/`#171`/`#172`/`#174`, `urakozz v1.15.0`, `llama.cpp` `#35859`/`#36050`/`#36074`/`#36121`, `arcangel #47`, `arcint 2.0.1`), NVIDIA (`Basalt v0.11.0`, `ExLlamaV3 v1.7.6`, `Strata v0.2.44` CUDA 13, `AtomicChat` LoRA Tracks 5–7), and `2× DGX Spark` (`DSV4.1` Baseline + `Hy4.1` Campaign)](posts/2026-12-30-multi-engine-coverage-update/index.qmd)**
+  - **Hardware & Firmware Milestones:** `linux-arc-2xb70` upgraded GuC firmware `70.72.1 → 70.83.0` (`1.46.0`), loading `70.83.0` on the second reboot (reboot 1 stayed on `70.72.1` at `27.73 / 27.07 GB/s`; reboot 2 loaded `70.83.0` with Resizable BAR `32 GB`, clean EDAC `0 CE / 0 UE`, and bidirectional Level Zero P2P `27.95 / 27.93 GB/s` on system driver `26.40.40196.15`). `linux-nv-1x3060-1x5060ti` completed a scored `Strata v0.2.44` `IQ3_S` DMTP-5 run under 4-tier ECC monitoring (max Tier 1, zero new or uncorrectable errors).
+  - **Strict Provenance Schema (`v1.2`) & Plain-English Q&A:** `templates/RECEIPT_SCHEMA.json` enforces `7–40` lowercase hex Hugging Face commit SHAs (or `n/a` only when no model weights are loaded — zero `"unknown"` or branch names) and adds optional single-line `asked`/`answer` fields populated on every run with every cited number backed in that receipt's `metrics`, `quality`, or `notes`.
+  - **Balanced Coverage:** Summarizes **36 receipts** from **34 distinct run directories** (plus **30 excluded directories** reconciling **64 total directories**), **6 external GitHub actions**, **3 external Hugging Face posts**, and **4 prior-window resolutions**. Failed, halted, blocked, and inconclusive runs are reported alongside wins.
+
+## Machine-Readable Data & Templates
+
+- **Summary CSV:** [`data/2026-12-30/lab_coverage_summary.csv`](https://github.com/jds1-ai/Lab-report-2026-12-30/blob/main/data/2026-12-30/lab_coverage_summary.csv)
+- **JSON Receipts:** [`data/2026-12-30/receipts.json`](https://github.com/jds1-ai/Lab-report-2026-12-30/blob/main/data/2026-12-30/receipts.json)
+- **Prior Reports:** [2026-12-25](https://jds1-ai.github.io/Lab-report-2026-12-25/) · [2026-12-22](https://jds1-ai.github.io/Lab-report-2026-12-22/) · [2026-12-15](https://jds1-ai.github.io/Lab-report-2026-12-15/) · [2026-12-06](https://jds1-ai.github.io/Lab-report-2026-12-06/) · [2026-12-04](https://jds1-ai.github.io/Lab-report-2026-12-04/)
+- **GitHub Repository:** <https://github.com/jds1-ai/Lab-report-2026-12-30>
+
+## Attribution
+
+Published by **`jds1-ai`** (owner/orchestrator). Measured, scored, audited, and drafted by the lab's **Claude agents**, **Google Antigravity agents**, and **Hermes agents**; reviewed by the account owner before publication.
